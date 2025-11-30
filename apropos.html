@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MonSite - À propos</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+    body { margin:0; font-family: 'Segoe UI', sans-serif; background:#eef3f9; color:#333; }
+    header { background: linear-gradient(90deg, #4267B2, #1DA1F2); color:white; text-align:center; padding:50px 10px; background-image: url('https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1350&q=80'); background-size:cover; background-blend-mode: overlay; }
+    header h1 { margin:0; font-size:3em; text-shadow:2px 2px 6px rgba(0,0,0,0.5); animation: fadeIn 2s; }
+    nav a { margin:0 15px; color:white; text-decoration:none; font-weight:bold; transition:0.3s; }
+    nav a:hover { color:#ffd700; }
+    main { padding:50px 20px; text-align:center; animation: fadeIn 2s; }
+    main h2 { font-size:2.2em; margin-bottom:20px; }
+    main p { font-size:1.2em; line-height:1.5; max-width:700px; margin:0 auto 20px; }
+    a.contact-link { display:inline-block; padding:15px 25px; background:#ff4b5c; color:white; text-decoration:none; border-radius:10px; transition:0.3s; }
+    a.contact-link:hover { background:#ff1f3a; transform: scale(1.05); }
+    footer { text-align:center; padding:20px; background:#333; color:white; margin-top:50px; }
+    @keyframes fadeIn { from {opacity:0; transform: translateY(20px);} to {opacity:1; transform: translateY(0);} }
+</style>
+</head>
+<body>
+<header>
+    <h1>À propos de MonSite</h1>
+    <nav>
+        <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
+        <a href="apropos.html"><i class="fa-solid fa-info-circle"></i> À propos</a>
+        <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Qui sommes-nous?</h2>
+    <p>MonSite est une plateforme simple et moderne pour partager vos idées et informations. Notre objectif est de rendre l'expérience utilisateur agréable et intuitive.</p>
+    <p>Nous croyons en la simplicité, la rapidité et la clarté.</p>
+    <a class="contact-link" href="tel:+212707189077"><i class="fa-solid fa-phone"></i> Contactez-nous directement</a>
+</main>
+
+<footer>
+    <p>&copy; 2025 MonSite. Tous droits réservés.</p>
+</footer>
+</body>
+</html>
